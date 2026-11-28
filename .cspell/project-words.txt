@@ -222,3 +222,5 @@ tinyspeck
 kiok
 nani
 HHKB
+katex
+micromark
