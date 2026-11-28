@@ -1,3 +1,8 @@
 # yaml-language-server: $schema=https://www.schemastore.org/pnpm-workspace.json
 allowBuilds:
   '@biomejs/biome': false
+overrides:
+  # katex の Dependabot アラート（#65）の修正版は 0.18.2 以降だけで、micromark-extension-math
+  # （最新 3.1.0）は ^0.16.0 を要求し続けている。markdownlint は数式の構文解析だけを使い katex の描画は呼ばない。
+  # micromark-extension-math が 0.18 以降を受け入れたら外す。
+  'micromark-extension-math>katex': 0.18.2
