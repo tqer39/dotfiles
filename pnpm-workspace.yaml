@@ -11,4 +11,4 @@ overrides:
   # textlint が使う glob だけを 14 系にする。glob 14 は照合の実装を配布物に同梱しているので、
   # 照合ライブラリだけを差し替えずに glob ごと上げる。
   # textlint が glob 14 以降を要求するようになったら外す。
-  'textlint>glob': 14.0.6
+  'textlint>glob': 14.0.7
