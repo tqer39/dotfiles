@@ -5,7 +5,7 @@
   "packageManager": "pnpm@12.24.0",
   "devDependencies": {
     "@biomejs/biome": "1.9.4",
-    "cspell": "10.6.0",
+    "cspell": "10.7.0",
     "markdownlint-cli2": "0.24.2",
     "prettier": "3.10.1",
     "textlint": "15.8.0",
