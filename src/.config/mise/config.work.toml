@@ -11,7 +11,7 @@ node = "lts"
 "npm:@github/copilot" = "1.0.117"
 "ubi:DataDog/pup" = "2.7.3"
 python = "3.15.2"
-uv = "0.13.10"
+uv = "0.13.13"
 
 # Official macOS binaries; keep the version and publisher checksums together.
 [tools."github:jacobbednarz/cf-vault"]
