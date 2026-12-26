@@ -5,7 +5,7 @@ trivy = "0.77.0"
 biome = "2.6.9"
 lefthook = "2.3.2"
 node = "26"
-pnpm = "12.27.0"
+pnpm = "12.29.0"
 "npm:rulesync" = "43.20.1"
 
 [settings]
