@@ -10,7 +10,7 @@ node = "lts"
 "npm:@openai/codex" = "0.174.0"
 "npm:@github/copilot" = "1.0.121"
 "ubi:DataDog/pup" = "2.7.5"
-python = "3.15.2"
+python = "3.15.3"
 uv = "0.13.13"
 
 # Official macOS binaries; keep the version and publisher checksums together.
