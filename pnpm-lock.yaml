@@ -183,7 +183,7 @@ settings:
 
 overrides:
   micromark-extension-math>katex: 0.19.1
-  textlint>glob: 15.0.5
+  textlint>glob: 15.0.14
 
 importers:
 
@@ -1152,8 +1152,8 @@ packages:
     resolution: {integrity: sha512-AOIgSQCepiJYwP3ARnGx+5VnTu2HBYdzbGP45eLw1vr3zB3vZLeyed1sC9hnbcOc9/SrMyM5RPQrkGz4aS9Zow==}
     engines: {node: '>= 6'}
 
-  glob@15.0.5:
-    resolution: {integrity: sha512-mjC33OaVpvGP6fgQfG4IC/NdDnC50EgW0mTvOqMdW43l8UW7tU5iSUEhR8YgZ3z8lEiCCJKVocWcTmQgpnLIzw==}
+  glob@15.0.14:
+    resolution: {integrity: sha512-JkjkvDiWnQ5FkEJrS8ttopgKak3MZMshiBVQBEEiisSdiw1bcE8rGmAz/WkfLXNU9XljJwpWyqvZQIlyg5YTgw==}
     engines: {node: 20 || >=22}
 
   global-directory@5.0.0:
@@ -3413,7 +3413,7 @@ snapshots:
     dependencies:
       is-glob: 4.0.3
 
-  glob@15.0.5:
+  glob@15.0.14:
     dependencies:
       minimatch: 11.0.31
       path-scurry: 4.1.8
@@ -4843,7 +4843,7 @@ snapshots:
       '@textlint/utils': 15.8.0
       debug: 4.4.3
       file-entry-cache: 10.1.4
-      glob: 15.0.5
+      glob: 15.0.14
       md5: 2.3.0
       optionator: 0.9.4
       path-to-glob-pattern: 2.0.1
