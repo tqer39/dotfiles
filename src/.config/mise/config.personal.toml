@@ -10,7 +10,6 @@ node = "26"
 
 # AI CLI Tools
 "npm:@google/gemini-cli" = "latest"
-"npm:@github/copilot" = "latest"
 "npm:ctx7" = "latest"
 
 # Official macOS binaries; keep the version and publisher checksums together.
