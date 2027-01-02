@@ -6,7 +6,7 @@ biome = "2.6.9"
 lefthook = "2.3.3"
 node = "26"
 pnpm = "12.29.0"
-"npm:rulesync" = "47.0.0"
+"npm:rulesync" = "48.0.0"
 
 [settings]
 # cpython-3.13.0+20241016 ビルドに GitHub artifact attestation がなく
